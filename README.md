@@ -1,5 +1,10 @@
-## Hi there 👋
+## Welcome to my GitHub 😄
 
+Hey y'all! My name is Edison and I'm a sophomore at Washington and Lee. Currently the CS classes I am enrolled in are Software Development, and Discrete math. After this semester I'll be roughly halfway done with the major. Because of this, I also plan on majoring in Global Politics, and minoring in Middle Eastern South Asian Studies.
+
+## Fun Fact
+
+I have been to the least visited national park in the lower 48!
 <!--
 **MidwesternWernerHerzog/MidwesternWernerHerzog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
